@@ -1,0 +1,10 @@
+{
+  "name": "Remix: ai.XAU.NEWS | Verified Gold Intelligence",
+  "description": "Premium Gold (XAU/USD) market intelligence hub. Featuring AI-powered deep-scans, institutional price feeds, and verified EA trading signals for professional traders.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "screen-wake-lock",
+    "geolocation"
+  ]
+}

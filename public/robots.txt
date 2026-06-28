@@ -1,0 +1,10 @@
+
+User-agent: *
+Allow: /
+
+# Exclude sensitive areas
+Disallow: /admin/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://xau.news/sitemap.xml
